@@ -1,0 +1,60 @@
+Array
+(
+    [cafe_name] => Huan
+)
+Array
+(
+    [cafe_name] => Huan
+)
+Array
+(
+    [cafe_name] => Singku Cafe
+)
+Array
+(
+    [cafe_name] => Singku Cafe
+)
+Array
+(
+    [cafe_name] => Singku Cafe
+)
+Array
+(
+    [cafe_name] => Singku Cafe
+)
+Array
+(
+    [cafe_name] => Singku Cafe
+)
+Array
+(
+    [cafe_name] => Singku Cafe
+)
+Array
+(
+    [cafe_name] => Huan
+)
+Array
+(
+    [cafe_name] => Huan
+)
+Array
+(
+    [cafe_name] => Huan
+)
+Array
+(
+    [cafe_name] => Singku Cafe
+)
+Array
+(
+    [cafe_name] => Singku Cafe
+)
+Array
+(
+    [cafe_name] => 2
+)
+Array
+(
+    [cafe_name] => 2
+)
